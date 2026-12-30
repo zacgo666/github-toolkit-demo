@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不会代码也能用 GitHub · 课程配套页</title>
+<style>
+  :root{
+    --bg:#080c1a; --panel:#101728; --line:#1e2a44;
+    --txt:#eef3fb; --dim:#93a3bd; --acc:#3ddbe8; --amber:#ffce4a;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:
+      radial-gradient(900px 500px at 85% -10%, #0d3b4a 0%, transparent 60%),
+      radial-gradient(700px 500px at -10% 90%, #12224a 0%, transparent 60%),
+      var(--bg);
+    color:var(--txt);
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",Segoe UI,sans-serif;
+    line-height:1.75;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:64px 24px 80px}
+  .tag{display:inline-block;border:1px solid var(--acc);color:var(--acc);
+    font-size:13px;letter-spacing:.18em;padding:5px 12px;border-radius:999px}
+  h1{font-size:44px;line-height:1.25;margin:26px 0 10px;letter-spacing:-.02em}
+  h1 em{font-style:normal;color:var(--acc)}
+  .sub{color:var(--dim);font-size:17px;margin:0 0 44px}
+  h2{font-size:20px;margin:44px 0 16px;padding-left:12px;border-left:4px solid var(--acc)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .card b{display:block;font-size:16px;margin-bottom:6px}
+  .card span{color:var(--dim);font-size:14px}
+  ol{padding-left:22px;color:var(--dim)}
+  ol li{margin:8px 0}
+  ol li b{color:var(--txt);font-weight:600}
+  .note{border:1px dashed #2b3c5e;border-radius:12px;padding:16px 18px;color:var(--dim);font-size:14px}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
+    color:#61708c;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">COURSE PAGE</span>
+  <h1>不会代码，<br>也<em>能用</em> GitHub</h1>
+  <p class="sub">10 节课 · 跑通 30 个开源神器 —— 这是课程配套的演示页面，用于验证「网页文件放进仓库 → 打开一个开关 → 得到一个网址」这条路径完全可行。</p>
+
+  <h2>这个页面是怎么来的</h2>
+  <div class="grid">
+    <div class="card"><b>① 新建仓库</b><span>repo 名按规范命名，公开可见</span></div>
+    <div class="card"><b>② 上传文件</b><span>网页文件直接丢进仓库根目录，没写一行命令</span></div>
+    <div class="card"><b>③ 开启 Pages</b><span>设置里选分支，保存后等一两分钟</span></div>
+    <div class="card"><b>④ 拿到网址</b><span>就是你现在看到的这一页</span></div>
+  </div>
+
+  <h2>课程里会讲到的四件事</h2>
+  <ol>
+    <li><b>认界面</b> —— 一个仓库页面只看四个地方，五分钟看懂。</li>
+    <li><b>会搜索</b> —— 四个筛选语法，把玩具项目直接筛掉。</li>
+    <li><b>能判断</b> —— 五个检查点，两分钟看出一项目靠不靠谱。</li>
+    <li><b>用起来</b> —— Release 下载、解压、跑通，全程不需要写代码。</li>
+  </ol>
+
+  <h2>三条原则</h2>
+  <div class="note">
+    一、开源不等于免费商用，动手前先看 License。<br>
+    二、来源不明的安装脚本先打开看一遍，看不懂就别跑。<br>
+    三、名字越像的仓库越要警惕，认准星数与作者历史。
+  </div>
+
+  <footer>
+    <span>《不会代码也能用 GitHub：跑通 30 个开源神器》配套演示页</span>
+    <span>Static page · No server required</span>
+  </footer>
+</div>
+</body>
+</html>
